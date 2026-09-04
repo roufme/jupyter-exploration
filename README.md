@@ -1,1 +1,1 @@
-# jupyter-exploration
+This repository is for my ITAI 1378 lab. I used it to practice GitHub and Jupyter Notebooks. I created a notebook in Google Colab, added a text cell and a Python code cell, and saved the notebook here.# jupyter-exploration
