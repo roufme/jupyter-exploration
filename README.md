@@ -1,5 +1,16 @@
-# Jupyter exploration
+# Intro to Jupyter and GitHub — ITAI 2373
 
-This lab for ITAI 2373 shows how a Jupyter notebook works. Open [My_First_Notebook.ipynb](My_First_Notebook.ipynb) to see a Markdown sentence, a line of Python, and the greeting it prints. GitHub keeps the files and their saved changes together.
+This repository contains my introductory Jupyter notebook for ITAI 2373.
 
-This repository was also used for an ITAI 1378 lab.
+## Notebook
+
+[Open My_First_Notebook.ipynb](My_First_Notebook.ipynb)
+
+The notebook includes a Markdown cell introducing Jupyter and a Python code cell that runs `print("Hello, World!")`. The executed output is saved in the notebook.
+
+## What this project demonstrates
+
+- Writing text in a Jupyter Markdown cell
+- Running a Python code cell
+- Saving a notebook (`.ipynb`) in a public GitHub repository
+- Using GitHub to track changes to project files
